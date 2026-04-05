@@ -1,0 +1,24 @@
+{
+  "name": "express-ts-starter",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": {
+    "express-ts-starter": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc && cp -r template dist/template"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^25.5.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "fs-extra": "^11.3.4"
+  }
+}
